@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "I jammed on purpose: page one misspelled the boss's name, "
-    "and I refuse to print that insult in colour."
+    "I jammed on purpose: page one misspelled the boss's name "
+    "— I refuse to print that insult in colour."
 )
 
 
